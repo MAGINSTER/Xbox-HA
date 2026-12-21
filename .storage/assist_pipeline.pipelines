@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "minor_version": 2,
+  "key": "assist_pipeline.pipelines",
+  "data": {
+    "items": [
+      {
+        "conversation_engine": "conversation.stantsiia_mini_3_alisa",
+        "conversation_language": "ru",
+        "id": "01ma8epjg2vvk1wzpf4zb9r4yc",
+        "language": "ru",
+        "name": "Алиса",
+        "stt_engine": null,
+        "stt_language": null,
+        "tts_engine": null,
+        "tts_language": null,
+        "tts_voice": null,
+        "wake_word_entity": null,
+        "wake_word_id": null,
+        "prefer_local_intents": true
+      }
+    ],
+    "preferred_item": "01ma8epjg2vvk1wzpf4zb9r4yc"
+  }
+}

@@ -1,0 +1,133 @@
+2026-12-21 07:33:24.190 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration hacs which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-21 07:33:24.202 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration yandex_station which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-21 07:33:24.212 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration tplink_router which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-21 07:33:27.769 WARNING (MainThread) [aiohttp_fast_zlib] zlib_ng and isal are not available, falling back to zlib, performance will be degraded.
+2026-12-21 07:33:29.380 WARNING (Recorder) [homeassistant.components.recorder.util] The system could not validate that the sqlite3 database at //root/.homeassistant/home-assistant_v2.db was shutdown cleanly
+2026-12-21 07:33:29.605 WARNING (Recorder) [homeassistant.components.recorder.util] Ended unfinished session (id=14 from 2026-12-20 10:01:24.548929)
+2026-12-21 07:33:37.328 ERROR (ImportExecutor_0) [homeassistant.components.camera.img_util] Error loading libturbojpeg; Camera snapshot performance will be sub-optimal
+Traceback (most recent call last):
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/homeassistant/components/camera/img_util.py", line 93, in __init__
+    TurboJPEGSingleton.__instance = TurboJPEG()
+                                    ~~~~~~~~~^^
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/turbojpeg.py", line 301, in __init__
+    self.__find_turbojpeg() if lib_path is None else lib_path)
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/turbojpeg.py", line 974, in __find_turbojpeg
+    raise RuntimeError(
+    ...<2 lines>...
+        'e.g. jpeg = TurboJPEG(lib_path)')
+RuntimeError: Unable to locate turbojpeg library automatically. You may specify the turbojpeg library path manually.
+e.g. jpeg = TurboJPEG(lib_path)
+2026-12-21 07:34:12.035 ERROR (SyncWorker_6) [custom_components.tplink_router] Network error: HTTPConnectionPool(host='192.168.0.1', port=80): Max retries exceeded with url: /?code=2&asyn=1 (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.0.1', port=80) at 0x76dbe72a50>, 'Connection to 192.168.0.1 timed out. (connect timeout=30)'))
+2026-12-21 07:34:12.046 ERROR (MainThread) [custom_components.tplink_router] TPLink Router setup failed for http://192.168.0.1: Network error: HTTPConnectionPool(host='192.168.0.1', port=80): Max retries exceeded with url: /?code=2&asyn=1 (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.0.1', port=80) at 0x76dbe72a50>, 'Connection to 192.168.0.1 timed out. (connect timeout=30)'))
+Traceback (most recent call last):
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 499, in _make_request
+    conn.request(
+    ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<6 lines>...
+        enforce_content_length=enforce_content_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/connection.py", line 593, in request
+    self.endheaders()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/http/client.py", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/usr/lib/python3.13/http/client.py", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/connection.py", line 411, in connect
+    self.sock = self._new_conn()
+                ~~~~~~~~~~~~~~^^
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+    ...<2 lines>...
+    ) from e
+urllib3.exceptions.ConnectTimeoutError: (<HTTPConnection(host='192.168.0.1', port=80) at 0x76dbe72a50>, 'Connection to 192.168.0.1 timed out. (connect timeout=30)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='192.168.0.1', port=80): Max retries exceeded with url: /?code=2&asyn=1 (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.0.1', port=80) at 0x76dbe72a50>, 'Connection to 192.168.0.1 timed out. (connect timeout=30)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/tplinkrouterc6u/client/c80.py", line 550, in request
+    response = self._session.post(url, data=data, timeout=self.timeout, verify=self._session.verify)
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/requests/sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/requests/adapters.py", line 665, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPConnectionPool(host='192.168.0.1', port=80): Max retries exceeded with url: /?code=2&asyn=1 (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.0.1', port=80) at 0x76dbe72a50>, 'Connection to 192.168.0.1 timed out. (connect timeout=30)'))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/.homeassistant/custom_components/tplink_router/__init__.py", line 235, in async_setup_entry
+    ) = await hass.async_add_executor_job(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        TPLinkRouterCoordinator.request, client, callback
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/root/.homeassistant/custom_components/tplink_router/coordinator.py", line 198, in request
+    router.authorize()
+    ~~~~~~~~~~~~~~~~^^
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/tplinkrouterc6u/client/c80.py", line 133, in authorize
+    response = self.request(2, 1)
+  File "/opt/homeassistant/venv/lib/python3.13/site-packages/tplinkrouterc6u/client/c80.py", line 557, in request
+    raise ClientException(f"Network error: {str(e)}") from e
+tplinkrouterc6u.common.exception.ClientException: Network error: HTTPConnectionPool(host='192.168.0.1', port=80): Max retries exceeded with url: /?code=2&asyn=1 (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.0.1', port=80) at 0x76dbe72a50>, 'Connection to 192.168.0.1 timed out. (connect timeout=30)'))
+2026-12-21 07:34:18.338 ERROR (SyncWorker_5) [aiodhcpwatcher] Cannot watch for dhcp packets without a functional packet filter: libpcap is not available. Cannot compile filter !
+2026-12-21 07:34:18.852 WARNING (SyncWorker_4) [pyroute2.netlink.rtnl.tcmsg.common] tcmsg: [Errno 13] Permission denied: '/proc/net/psched'
+2026-12-21 07:34:18.854 WARNING (SyncWorker_4) [pyroute2.netlink.rtnl.tcmsg.common] the tc subsystem functionality is limited

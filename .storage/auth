@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "auth",
+  "data": {
+    "users": [
+      {
+        "id": "b237a1d8ab4047278d387d19af513790",
+        "group_ids": [
+          "system-read-only"
+        ],
+        "is_owner": false,
+        "is_active": true,
+        "name": "Home Assistant Content",
+        "system_generated": true,
+        "local_only": false
+      },
+      {
+        "id": "616fafe11351442c98994944736c5075",
+        "group_ids": [
+          "system-admin"
+        ],
+        "is_owner": true,
+        "is_active": true,
+        "name": "Retex",
+        "system_generated": false,
+        "local_only": false
+      }
+    ],
+    "groups": [
+      {
+        "id": "system-admin",
+        "name": "Administrators"
+      },
+      {
+        "id": "system-users",
+        "name": "Users"
+      },
+      {
+        "id": "system-read-only",
+        "name": "Read Only"
+      }
+    ],
+    "credentials": [
+      {
+        "id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "auth_provider_type": "homeassistant",
+        "auth_provider_id": null,
+        "data": {
+          "username": "retex"
+        }
+      }
+    ],
+    "refresh_tokens": [
+      {
+        "id": "7c2e31c99c444758b5416214e1e262d6",
+        "user_id": "b237a1d8ab4047278d387d19af513790",
+        "client_id": null,
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "system",
+        "created_at": "2026-12-19T23:57:17.970920+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "194aeeb54d53f9ff3dd245152a21504ec684a68aa75e7e95e42a6cdade8521c7e493c3e9d6800f7c47c63a400bc58590c70cd328cd17cef7261ba9c4ee755f82",
+        "jwt_key": "986b581aee10b09cec220a0658d89cae546592f3642a4d7e25e87b04ecc349ae0e2bdbd62ca10e75a9c2a4232d54e97f1a2f8cf6254439651093e9903c43f33b",
+        "last_used_at": null,
+        "last_used_ip": null,
+        "expire_at": null,
+        "credential_id": null,
+        "version": "2026.2.3"
+      },
+      {
+        "id": "d06904ae9ab64e8d9593c5258bf581a4",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-19T23:59:33.650683+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "830bcc72b0841fe50ae0836e16e20af10822d0f9362034b65f97b12b0dcc57f4074194d45ed8c429065c0b39668ecddb42489095666b1c1a66c8d0f3acfe74f9",
+        "jwt_key": "972ee691d41303e34fe5815dad250c9f75d9e66f567bd691417b6ff90b10c5ef774f874e5dbae536dc5ce3190477ef007c4fcfbebd47a4b1fe31b82753fa7d68",
+        "last_used_at": "2026-12-20T02:22:19.005830+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805509339.00583,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "c91647190bc443cf8899d631515f8af5",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-20T00:12:32.735103+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "58c02fd75a72fe2dee8feef4b470e2a8a3ec9174adc9f0d490378b87be0e15b9f1039a87b1a8e5d7b2e70b142293770e4bc7424c314351af9c39f4d6f8029125",
+        "jwt_key": "59cc11c7cd05dfa6002eb33adb949a52867fd35324f1c58c3173eba448ac933a9dbd8880132346a0478c3fef3b83b2df75235a844e96cdfa03e50143bc25d1e0",
+        "last_used_at": "2026-12-20T00:12:32.735360+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805501552.73536,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "96438c7d91434a0a9404e5933a2d9f34",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-20T00:23:58.743234+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "889d18018ecffc1dd3079e357fa9bd72e2c5fc5ce20972322fd4ac09cf9ea7154fd69e0a548c49e37b0b9f827b285e1c5962b95ed1f73b3908bbfd566a2fc507",
+        "jwt_key": "59c6d272dd67eeb14ebbb7751a6bb40cb60f4d7744c1f68c8330ed2485f83b0b506abdaefbabdfd110887be88094ba44b8b007d78c7a832e16fe70d570c1c777",
+        "last_used_at": "2026-12-20T00:23:58.743594+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805502238.743594,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "ae694b64a1b04888827ff37df998611e",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-20T00:28:43.279939+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "7615533e710f4bc989ca23d3d4aa6e1e79068e04b125f00364e831ff4714d5c7015f8919b29a5629e9053332cbf964e17294e426a2b383eb9407057a2ebe1eb5",
+        "jwt_key": "3728de55b1cc3e75f8a77cbe3797db3b35b6cde837276d4f8ab3673be6896a9bca40f3cca0c6a3d6411a50613465d971542cace255837e1c0065087a1de16d83",
+        "last_used_at": "2026-12-20T00:28:43.280069+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805502523.280069,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "d3cc4c0cf9ca4610af682bb352185cbe",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-20T00:40:42.474987+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "fda19088d7a4b56937fc077b9c70940a4489734eabe229c61960254d87e9221c51638844b5800dad5d54b871212f4b091dd5a3ae01636fda630807a8585f4418",
+        "jwt_key": "5fdd9aeb88d73645c45e71dd40753eab45a11331d3ce5d3b9d368e85605250983479f8c97e631d30fd3ec5408839228312b6927cdf8c17c2110dec7339914cac",
+        "last_used_at": "2026-12-20T01:11:02.359671+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805505062.359671,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "3e0c2381571c414ca80ba3adc1ceec3e",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-20T01:41:15.830403+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "e958ce15054b7bade0ab66fdd810bcba5345f0c9295e34b0cac3604e2904d1c9ff965a3d38b530b5beb0b3f8c3a8053be9a4196ba291bc282f495a408dc8a80b",
+        "jwt_key": "22e11247f05c8520793f50833a03b617592cc2545d0ae90d93844f1473a7111c4b94d18bf0b0904eb969d26bb4f07b91e98e28741e29a99aea2e44a17ca29c0e",
+        "last_used_at": "2026-12-20T01:41:15.830967+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805506875.830967,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "6522626c2c1d47aa89d033236d0c5f1d",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-20T01:47:17.068914+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "c4994e19f5f7b0348bf022937176d1223f7881b36e354fb5a33e16424394e084057fc5b96abfd03bcf30ccef38abf45a1f59a80f6df6310c1657bab96cd4a946",
+        "jwt_key": "cfa7ff811c4bf01ebb0cf1566f6733735d10833649a30f3ee0e3043c1bc60e06882429f6fd207fe71af8c1f074dbb4a110196726ca442f34c58249d61633fd56",
+        "last_used_at": "2026-12-20T01:47:17.069138+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805507237.069138,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "8a2762f1c4ac42d9b8e2a6fae7a5697e",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-20T10:02:28.854105+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "7f106f9dbc13bf40cd96a0fbcbff0a28a8956a3a3f8baedeeb559a344416735947bd102ee55f5493a46127a891afe630d36b8a13086f872106d458e451b1728e",
+        "jwt_key": "3790d496b07769700713090be8dd4993e2206478846902167327317902a557b456631c8644f4d232af79ef870e40308520d529efbd591e1dceac32a204de7d93",
+        "last_used_at": "2026-12-20T10:02:28.854228+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805536948.854228,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      },
+      {
+        "id": "cd2b340201d94b0badf1fbf7683c91c5",
+        "user_id": "616fafe11351442c98994944736c5075",
+        "client_id": "http://127.0.0.1:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-12-21T07:34:05.512693+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "15439ff499479461f8624792fe8d6293cbc78f240edb34dbe62bc5afd4b43bcdbebcf3d8b71f894938bf03a946f5bec273bf9ca8fc7a45db171224bbb1775eaf",
+        "jwt_key": "bf7c70bcf0277e68446ff43d6829676d87d50684af59ef46e36b14e433fdfc34308fd5b8a3268932e2642e0227a2feff4eba9467e9fd947816912cf114ab0017",
+        "last_used_at": "2026-12-21T07:34:05.512813+00:00",
+        "last_used_ip": "127.0.0.1",
+        "expire_at": 1805614445.512813,
+        "credential_id": "d14bb2378efe4ae5aeaeedcea0052310",
+        "version": "2026.2.3"
+      }
+    ]
+  }
+}

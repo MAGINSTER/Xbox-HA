@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "auth_provider.homeassistant",
+  "data": {
+    "users": [
+      {
+        "username": "retex",
+        "password": "JDJiJDEyJDJSQU52dVhLcm9kcVI4eVpJUlJmNmVhMTRVaHlER05ackl3YXQucHhhazBIVHBiZjdoNG9X"
+      }
+    ]
+  }
+}

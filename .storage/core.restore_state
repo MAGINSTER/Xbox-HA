@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "core.restore_state",
+  "data": [
+    {
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-12-21T07:33:33.818090+00:00","last_reported":"2026-12-21T07:33:33.818090+00:00","last_updated":"2026-12-21T07:33:33.818090+00:00","context":{"id":"01MABRA7ZTVK7M00MNG72ZCW2S","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Автоматическое резервное копирование"},"last_changed":"2026-12-21T07:33:34.298439+00:00","last_reported":"2026-12-21T07:33:34.298439+00:00","last_updated":"2026-12-21T07:33:34.298439+00:00","context":{"id":"01MABRA8ET11H0XPGE2R1WQ19S","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "last_event_type": null,
+        "last_event_attributes": null
+      },
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"script.xbox_rental_start","state":"off","attributes":{"last_triggered":null,"mode":"restart","current":0,"icon":"mdi:play-circle","friendly_name":"Xbox аренда - старт"},"last_changed":"2026-12-21T07:33:37.823926+00:00","last_reported":"2026-12-21T07:33:37.823926+00:00","last_updated":"2026-12-21T07:33:37.823926+00:00","context":{"id":"01MABRABWZ7AD28028TFSEQ2DN","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"script.xbox_rental_stop","state":"off","attributes":{"last_triggered":null,"mode":"restart","current":0,"icon":"mdi:stop-circle","friendly_name":"Xbox аренда - стоп (безопасно)"},"last_changed":"2026-12-21T07:33:37.824255+00:00","last_reported":"2026-12-21T07:33:37.824255+00:00","last_updated":"2026-12-21T07:33:37.824255+00:00","context":{"id":"01MABRABX0ZYKQ94AK99VEF1BF","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"script.xbox_rental_extend_15","state":"off","attributes":{"last_triggered":null,"mode":"restart","current":0,"icon":"mdi:timer-plus","friendly_name":"Xbox аренда - продлить на 15 мин"},"last_changed":"2026-12-21T07:33:37.824479+00:00","last_reported":"2026-12-21T07:33:37.824479+00:00","last_updated":"2026-12-21T07:33:37.824479+00:00","context":{"id":"01MABRABX0E2HF854H47GJSR3F","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"input_text.xbox_rental_note","state":"unknown","attributes":{"editable":false,"min":0,"max":100,"pattern":null,"mode":"text","icon":"mdi:text","friendly_name":"Заметка по аренде Xbox"},"last_changed":"2026-12-21T07:33:37.889391+00:00","last_reported":"2026-12-21T07:33:37.889391+00:00","last_updated":"2026-12-21T07:33:37.889391+00:00","context":{"id":"01MABRABZ1CRA5KERKKJ19SDWK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"person.retex","state":"unknown","attributes":{"editable":true,"id":"retex","device_trackers":[],"source":"person.retex","user_id":"616fafe11351442c98994944736c5075","friendly_name":"Retex"},"last_changed":"2026-12-21T07:33:37.890052+00:00","last_reported":"2026-12-21T07:33:37.890052+00:00","last_updated":"2026-12-21T07:33:37.890052+00:00","context":{"id":"01MABRABZ27TZPYPHEMAZEA34C","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"timer.xbox_rental","state":"idle","attributes":{"duration":"0:00:00","editable":false,"icon":"mdi:xbox","friendly_name":"Таймер аренды Xbox"},"last_changed":"2026-12-21T07:33:37.890729+00:00","last_reported":"2026-12-21T07:33:37.890729+00:00","last_updated":"2026-12-21T07:33:37.890729+00:00","context":{"id":"01MABRABZ28AJM14TE8TZKKZP6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"input_number.xbox_rental_minutes","state":"5.0","attributes":{"initial":null,"editable":false,"min":5.0,"max":480.0,"step":5.0,"mode":"slider","unit_of_measurement":"min","icon":"mdi:timer-outline","friendly_name":"Длительность аренды Xbox (мин)"},"last_changed":"2026-12-21T07:33:37.891230+00:00","last_reported":"2026-12-21T07:33:37.891230+00:00","last_updated":"2026-12-21T07:33:37.891230+00:00","context":{"id":"01MABRABZ3W8QXFCCQ89PP64K0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.xbox_arenda_preduprezhdenie_za_5_minut","state":"on","attributes":{"id":"xbox_rental_warning_5min","last_triggered":"2026-12-20T01:53:46.747831+00:00","mode":"single","current":0,"friendly_name":"Xbox аренда - предупреждение за 5 минут"},"last_changed":"2026-12-21T07:33:42.160417+00:00","last_reported":"2026-12-21T07:33:42.160417+00:00","last_updated":"2026-12-21T07:33:42.160417+00:00","context":{"id":"01MABRAG4GQ905ENMMQM4MT9F9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.xbox_arenda_zavershenie_bezopasnoe","state":"on","attributes":{"id":"xbox_rental_finished","last_triggered":"2026-12-20T01:52:57.012099+00:00","mode":"single","current":0,"friendly_name":"Xbox аренда - завершение (безопасное)"},"last_changed":"2026-12-21T07:33:42.160817+00:00","last_reported":"2026-12-21T07:33:42.160817+00:00","last_updated":"2026-12-21T07:33:42.160817+00:00","context":{"id":"01MABRAG4GW1VGJ6BKE10C1NKK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.xbox_arenda_otmena","state":"on","attributes":{"id":"xbox_rental_manual_cancel","last_triggered":"2026-12-20T01:53:48.832776+00:00","mode":"single","current":0,"friendly_name":"Xbox аренда - отмена"},"last_changed":"2026-12-21T07:33:42.161048+00:00","last_reported":"2026-12-21T07:33:42.161048+00:00","last_updated":"2026-12-21T07:33:42.161048+00:00","context":{"id":"01MABRAG4HAZA2EFSGAK3EK3S5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"update.hacs_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2.0.5","in_progress":false,"latest_version":"2.0.5","release_summary":null,"release_url":"https://github.com/hacs/integration/releases/2.0.5","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/hacs/icon.png","friendly_name":"HACS update","supported_features":23},"last_changed":"2026-12-21T07:33:45.728428+00:00","last_reported":"2026-12-21T07:33:45.728428+00:00","last_updated":"2026-12-21T07:33:45.728428+00:00","context":{"id":"01MABRAKM032N5E1188MYPBTDS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"update.yandex_station_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v3.22.3","in_progress":false,"latest_version":"v3.22.3","release_summary":null,"release_url":"https://github.com/AlexxIT/YandexStation/releases/v3.22.3","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/yandex_station/icon.png","friendly_name":"Yandex.Station update","supported_features":23},"last_changed":"2026-12-21T07:33:45.728955+00:00","last_reported":"2026-12-21T07:33:45.728955+00:00","last_updated":"2026-12-21T07:33:45.728955+00:00","context":{"id":"01MABRAKM02PQ9Y9QSGJ8BFTPA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"update.tp_link_router_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v2.44.0","in_progress":false,"latest_version":"v2.53.0","release_summary":null,"release_url":"https://github.com/AlexandrErohin/home-assistant-tplink-router/releases/v2.53.0","skipped_version":"v2.53.0","title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/tplink_router/icon.png","friendly_name":"TP-Link Router update","supported_features":23},"last_changed":"2026-12-21T07:33:45.729363+00:00","last_reported":"2026-12-21T07:33:45.729363+00:00","last_updated":"2026-12-21T07:33:45.729363+00:00","context":{"id":"01MABRAKM1QEF4P2HQQX5XNHW0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"conversation.stantsiia_mini_3_alisa","state":"unknown","attributes":{"friendly_name":"Станция Мини 3 Алиса","supported_features":1},"last_changed":"2026-12-21T07:33:46.185642+00:00","last_reported":"2026-12-21T07:33:46.185642+00:00","last_updated":"2026-12-21T07:33:46.185642+00:00","context":{"id":"01MABRAM29181XS241156MGERG","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"media_player.yandex_station_m01tbv600szh5k","state":"idle","attributes":{"sound_mode_list":["Произнеси текст","Выполни команду"],"volume_level":0.5,"is_volume_muted":false,"sound_mode":"Произнеси текст","entity_picture_local":null,"assumed_state":true,"friendly_name":"Станция Мини 3","supported_features":214973},"last_changed":"2026-12-21T07:33:46.855406+00:00","last_reported":"2026-12-21T07:33:46.855406+00:00","last_updated":"2026-12-21T07:33:46.855406+00:00","context":{"id":"01MABRAMQ78QHZF7A38SVXZRTV","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "sound_mode": "Произнеси текст"
+      },
+      "last_seen": "2026-12-21T07:34:12.216275+00:00"
+    },
+    {
+      "state": {"entity_id":"button.tp_link_router_reboot","state":"unavailable","attributes":{"device_class":"restart","friendly_name":"TP-Link Router Reboot"},"last_changed":"2026-12-21T05:30:10.570009+00:00","last_reported":"2026-12-21T05:30:10.570009+00:00","last_updated":"2026-12-21T05:30:10.570009+00:00","context":{"id":"01MABH8A8AV5207J1P6A41E5PK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.desktop_bcs0b3k","state":"unavailable","attributes":{"icon":"mdi:lan-disconnect","friendly_name":"DESKTOP-BCS0B3K"},"last_changed":"2026-12-21T05:30:10.570847+00:00","last_reported":"2026-12-21T05:30:10.570847+00:00","last_updated":"2026-12-21T05:30:10.570847+00:00","context":{"id":"01MABH8A8A94SZGY9BJAGVN0Q7","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.nataly","state":"unavailable","attributes":{"icon":"mdi:lan-disconnect","friendly_name":"Nataly-"},"last_changed":"2026-12-21T05:30:10.571384+00:00","last_reported":"2026-12-21T05:30:10.571384+00:00","last_updated":"2026-12-21T05:30:10.571384+00:00","context":{"id":"01MABH8A8BY3YZH41MCRQK0XCD","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.android_c36697b1abd3f218","state":"unavailable","attributes":{"icon":"mdi:lan-connect","friendly_name":"android-c36697b1abd3f218"},"last_changed":"2026-12-21T05:30:10.584187+00:00","last_reported":"2026-12-21T05:30:10.584187+00:00","last_updated":"2026-12-21T05:30:10.584187+00:00","context":{"id":"01MABH8A8RTSGNFMVENGGYSQ21","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.m2004j19c_redmi9","state":"unavailable","attributes":{"icon":"mdi:lan-connect","friendly_name":"M2004J19C-Redmi9"},"last_changed":"2026-12-21T05:30:10.584419+00:00","last_reported":"2026-12-21T05:30:10.584419+00:00","last_updated":"2026-12-21T05:30:10.584419+00:00","context":{"id":"01MABH8A8RJPJNBJDX2E7CD3FA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.rnest_doprega","state":"unavailable","attributes":{"icon":"mdi:lan-disconnect","friendly_name":"RNEST-DOPREGA"},"last_changed":"2026-12-21T05:30:10.584497+00:00","last_reported":"2026-12-21T05:30:10.584497+00:00","last_updated":"2026-12-21T05:30:10.584497+00:00","context":{"id":"01MABH8A8RPAGYYW06G1F0RDQW","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.redmi_12c","state":"unavailable","attributes":{"icon":"mdi:lan-disconnect","friendly_name":"Redmi-12C"},"last_changed":"2026-12-21T05:30:10.584535+00:00","last_reported":"2026-12-21T05:30:10.584535+00:00","last_updated":"2026-12-21T05:30:10.584535+00:00","context":{"id":"01MABH8A8R1S56MB6B9KA3YENX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.redmi_note_14","state":"unavailable","attributes":{"icon":"mdi:lan-disconnect","friendly_name":"Redmi-Note-14"},"last_changed":"2026-12-21T05:30:10.584565+00:00","last_reported":"2026-12-21T05:30:10.584565+00:00","last_updated":"2026-12-21T05:30:10.584565+00:00","context":{"id":"01MABH8A8RFNYV3X7NG3MY8QWK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.redmi_note_15","state":"unavailable","attributes":{"icon":"mdi:lan-disconnect","friendly_name":"REDMI-Note-15"},"last_changed":"2026-12-21T05:30:10.584722+00:00","last_reported":"2026-12-21T05:30:10.584722+00:00","last_updated":"2026-12-21T05:30:10.584722+00:00","context":{"id":"01MABH8A8RR5AHGFWEGFAMS2WN","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.ac_ba_c0_d2_d5_e6","state":"unavailable","attributes":{"icon":"mdi:lan-connect","friendly_name":"AC-BA-C0-D2-D5-E6"},"last_changed":"2026-12-21T05:30:10.584768+00:00","last_reported":"2026-12-21T05:30:10.584768+00:00","last_updated":"2026-12-21T05:30:10.584768+00:00","context":{"id":"01MABH8A8RN21QPEFRX0TTHBP3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.redmi_note_15_2","state":"unavailable","attributes":{"icon":"mdi:lan-connect","friendly_name":"REDMI-Note-15"},"last_changed":"2026-12-21T05:30:10.584801+00:00","last_reported":"2026-12-21T05:30:10.584801+00:00","last_updated":"2026-12-21T05:30:10.584801+00:00","context":{"id":"01MABH8A8RHC3CKH22JS117R87","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-21T06:25:53.498176+00:00"
+    },
+    {
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-12-20T00:28:36.542154+00:00","last_reported":"2026-12-20T00:28:36.542154+00:00","last_updated":"2026-12-20T00:28:36.542154+00:00","context":{"id":"01MA8DKD9YQ4C732SJHGMA9KSC","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-12-20T00:28:44.247469+00:00"
+    }
+  ]
+}
