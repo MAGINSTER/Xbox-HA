@@ -1,0 +1,184 @@
+# Безопасная аренда Xbox для Remote Play (без резкого отключения питания)
+# ВАЖНО: не используйте умную розетку для "жёсткого" отключения Xbox во время сессии.
+
+input_number:
+  xbox_rental_minutes:
+    name: Длительность аренды Xbox (мин)
+    min: 5
+    max: 480
+    step: 5
+    mode: slider
+    unit_of_measurement: min
+    icon: mdi:timer-outline
+
+timer:
+  xbox_rental:
+    name: Таймер аренды Xbox
+    icon: mdi:xbox
+
+input_text:
+  xbox_rental_note:
+    name: Заметка по аренде Xbox
+    max: 100
+    icon: mdi:text
+
+script:
+  xbox_rental_start:
+    alias: Xbox аренда - старт
+    icon: mdi:play-circle
+    mode: restart
+    sequence:
+      - action: switch.turn_on
+        target:
+          entity_id: switch.tp_link_router_guest_wifi_5g
+      - action: timer.start
+        target:
+          entity_id: timer.xbox_rental
+        data:
+          duration: "{{ (states('input_number.xbox_rental_minutes') | int(60)) * 60 }}"
+      - action: persistent_notification.create
+        data:
+          title: "Xbox аренда запущена"
+          message: >-
+            Аренда запущена на {{ states('input_number.xbox_rental_minutes') | int(60) }} мин.
+            Гостевой Wi-Fi 5G включён. {{ states('input_text.xbox_rental_note') }}
+      - action: logbook.log
+        data:
+          name: Xbox аренда
+          message: >-
+            Старт на {{ states('input_number.xbox_rental_minutes') | int(60) }} мин. Гостевой Wi-Fi 5G включён.
+
+  xbox_rental_stop:
+    alias: Xbox аренда - стоп (безопасно)
+    icon: mdi:stop-circle
+    mode: restart
+    sequence:
+      - action: logbook.log
+        data:
+          name: Xbox аренда
+          message: "Ручная остановка аренды (будет выполнено безопасное завершение)."
+      - action: timer.finish
+        target:
+          entity_id: timer.xbox_rental
+
+  xbox_rental_extend_15:
+    alias: Xbox аренда - продлить на 15 мин
+    icon: mdi:timer-plus
+    mode: restart
+    sequence:
+      - variables:
+          remaining: >-
+            {% set fin = state_attr('timer.xbox_rental', 'finishes_at') %}
+            {% if states('timer.xbox_rental') == 'active' and fin %}
+              {{ [0, (as_timestamp(fin) - as_timestamp(now())) | int(0)] | max }}
+            {% else %}
+              0
+            {% endif %}
+          extra: 900
+          total: "{{ remaining + extra }}"
+      - action: timer.start
+        target:
+          entity_id: timer.xbox_rental
+        data:
+          duration: "{{ total }}"
+      - action: persistent_notification.create
+        data:
+          title: "Xbox аренда продлена"
+          message: "Добавлено 15 минут."
+      - action: logbook.log
+        data:
+          name: Xbox аренда
+          message: "Продление на 15 минут."
+
+automation:
+  - id: xbox_rental_warning_5min
+    alias: "Xbox аренда - предупреждение за 5 минут"
+    mode: single
+    trigger:
+      - platform: event
+        event_type: timer.started
+        event_data:
+          entity_id: timer.xbox_rental
+    action:
+      - variables:
+          duration_seconds: >-
+            {% set d = state_attr('timer.xbox_rental', 'duration') %}
+            {% if d %}
+              {% set p = d.split(':') %}
+              {{ (p[0]|int(0))*3600 + (p[1]|int(0))*60 + (p[2]|int(0)) }}
+            {% else %}
+              0
+            {% endif %}
+      - condition: template
+        value_template: "{{ duration_seconds > 300 }}"
+      - delay:
+          seconds: "{{ duration_seconds - 300 }}"
+      - condition: state
+        entity_id: timer.xbox_rental
+        state: active
+      - action: persistent_notification.create
+        data:
+          title: "Xbox аренда скоро закончится"
+          message: "Осталось 5 минут. Сохраните игру и завершите сессию Remote Play."
+      - action: logbook.log
+        data:
+          name: Xbox аренда
+          message: "Предупреждение за 5 минут до окончания."
+
+  - id: xbox_rental_finished
+    alias: "Xbox аренда - завершение (безопасное)"
+    mode: single
+    trigger:
+      - platform: event
+        event_type: timer.finished
+        event_data:
+          entity_id: timer.xbox_rental
+    action:
+      - action: persistent_notification.create
+        data:
+          title: "Xbox аренда завершена"
+          message: >-
+            Время аренды истекло. Гостевой Wi-Fi 5G будет выключен.
+            Если доступна сущность remote/media_player Xbox, будет отправлена штатная команда выключения (не отключение питания).
+      - action: logbook.log
+        data:
+          name: Xbox аренда
+          message: "Время аренды истекло. Безопасное завершение: выключение Xbox (если доступно) и отключение гостевого Wi-Fi 5G."
+      - variables:
+          xbox_remotes: "{{ integration_entities('xbox') | select('match', 'remote\\.') | list }}"
+          xbox_players: "{{ integration_entities('xbox') | select('match', 'media_player\\.') | list }}"
+      - if:
+          - condition: template
+            value_template: "{{ xbox_remotes | count > 0 }}"
+        then:
+          - action: remote.turn_off
+            target:
+              entity_id: "{{ xbox_remotes }}"
+      - if:
+          - condition: template
+            value_template: "{{ xbox_players | count > 0 }}"
+        then:
+          - action: media_player.turn_off
+            target:
+              entity_id: "{{ xbox_players }}"
+      - delay: "00:01:00"
+      - action: switch.turn_off
+        target:
+          entity_id: switch.tp_link_router_guest_wifi_5g
+
+  - id: xbox_rental_manual_cancel
+    alias: "Xbox аренда - отмена"
+    mode: single
+    trigger:
+      - platform: event
+        event_type: timer.cancelled
+        event_data:
+          entity_id: timer.xbox_rental
+    action:
+      - action: switch.turn_off
+        target:
+          entity_id: switch.tp_link_router_guest_wifi_5g
+      - action: logbook.log
+        data:
+          name: Xbox аренда
+          message: "Таймер аренды отменён вручную. Гостевой Wi-Fi 5G выключен."
