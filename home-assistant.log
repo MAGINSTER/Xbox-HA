@@ -131,3 +131,5 @@ tplinkrouterc6u.common.exception.ClientException: Network error: HTTPConnectionP
 2026-12-21 07:34:18.338 ERROR (SyncWorker_5) [aiodhcpwatcher] Cannot watch for dhcp packets without a functional packet filter: libpcap is not available. Cannot compile filter !
 2026-12-21 07:34:18.852 WARNING (SyncWorker_4) [pyroute2.netlink.rtnl.tcmsg.common] tcmsg: [Errno 13] Permission denied: '/proc/net/psched'
 2026-12-21 07:34:18.854 WARNING (SyncWorker_4) [pyroute2.netlink.rtnl.tcmsg.common] the tc subsystem functionality is limited
+2026-12-21 07:44:05.957 ERROR (MainThread) [homeassistant.components.xbox.coordinator] Error fetching xbox data: Failed to connect to Xbox Network due to a connection timeout
+2026-12-21 07:45:13.863 ERROR (MainThread) [homeassistant.components.xbox.coordinator] Error fetching xbox data: Failed to connect to Xbox Network due to a connection timeout
